@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/eMeetup.AppHost/eMeetup.AppHost.csproj" Id="8686cd1e-a926-4b7e-9796-8114e86bb29b" />
+    <Project Path="src/eMeetup.ServiceDefaults/eMeetup.ServiceDefaults.csproj" Id="258c627e-5806-45ea-bb11-1722a6e50c5e" />
+  </Folder>
+  <Folder Name="/src/API/" />
+  <Folder Name="/src/Clients/">
+    <Project Path="src/Clients/eMeetup.HybridApp/eMeetup.HybridApp.csproj" Id="391edc44-0e36-4891-800d-653a2b3f5e6d">
+      <Deploy Solution="Debug|*" />
+    </Project>
+    <Project Path="src/Clients/eMeetup.WebAppComponents/eMeetup.WebAppComponents.csproj" Id="a9727056-3e5b-4f67-ad5a-2e29673f9925" />
+  </Folder>
+  <Folder Name="/src/Common/" />
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/tests/">
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Packages.props" />
+    <File Path="NuGet.config" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>
