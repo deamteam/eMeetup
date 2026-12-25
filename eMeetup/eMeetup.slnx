@@ -10,7 +10,12 @@
     </Project>
     <Project Path="src/Clients/eMeetup.WebAppComponents/eMeetup.WebAppComponents.csproj" Id="a9727056-3e5b-4f67-ad5a-2e29673f9925" />
   </Folder>
-  <Folder Name="/src/Common/" />
+  <Folder Name="/src/Common/">
+    <Project Path="src/Common/eMeetup.Common.Application/eMeetup.Common.Application.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Domain/eMeetup.Common.Domain.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Infrastructure/eMeetup.Common.Infrastructure.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Presentation/eMeetup.Common.Presentation.csproj" />
+  </Folder>
   <Folder Name="/src/Modules/" />
   <Folder Name="/tests/">
   </Folder>
