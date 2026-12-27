@@ -89,7 +89,7 @@ internal sealed class TagRepository(UsersDbContext context, ILogger<TagRepositor
             return await _context.Tags
                 .Where(t => t.IsActive &&
                            (t.Name.ToLower().Contains(term) ||
-                            t.Description.ToLower().Contains(term)))
+                            (t.Description != null && t.Description.ToLower().Contains(term))))
                 .OrderBy(t => t.Name)
                 .ToListAsync(cancellationToken);
         }

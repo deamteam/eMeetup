@@ -108,20 +108,12 @@ internal sealed class UserRepository(UsersDbContext context, ILogger<UserReposit
         // Assuming IdentityId might be stored as a string representation of Guid
         var identityIdString = identityId.ToString();
 
-        return await context.Users
-            .Include(u => u.Photos)
-            .Include(u => u.Roles)
-            .SingleOrDefaultAsync(u => u.IdentityId == identityId, cancellationToken);
-
         try
         {
-            return await _context.Users
+            return await context.Users
                 .Include(u => u.Photos)
                 .Include(u => u.Roles)
-                .Include(u => u.Interests)
-                .ThenInclude(ui => ui.Tag)
-                //77.AsSplitQuery()
-                .FirstOrDefaultAsync(u => u.IdentityId == identityId, cancellationToken);
+                .SingleOrDefaultAsync(u => u.IdentityId == identityId, cancellationToken);
         }
         catch (Exception ex)
         {

@@ -17,10 +17,17 @@
     <Project Path="src/Common/eMeetup.Common.Presentation/eMeetup.Common.Presentation.csproj" />
   </Folder>
   <Folder Name="/src/Modules/" />
-  <Folder Name="/src/Modules/Events/" />
+  <Folder Name="/src/Modules/Events/">
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Application/eMeetup.Modules.Events.Application.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Domain/eMeetup.Modules.Events.Domain.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Infrastructure/eMeetup.Modules.Events.Infrastructure.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.IntegrationEvents/eMeetup.Modules.Events.IntegrationEvents.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Presentation/eMeetup.Modules.Events.Presentation.csproj" />
+  </Folder>
   <Folder Name="/src/Modules/Users/">
     <Project Path="src/Modules/Users/eMeetup.Modules.Users.Application/eMeetup.Modules.Users.Application.csproj" />
     <Project Path="src/Modules/Users/eMeetup.Modules.Users.Domain/eMeetup.Modules.Users.Domain.csproj" />
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.Infrastructure/eMeetup.Modules.Users.Infrastructure.csproj" />
     <Project Path="src/Modules/Users/eMeetup.Modules.Users.IntegrationEvents/eMeetup.Modules.Users.IntegrationEvents.csproj" />
     <Project Path="src/Modules/Users/eMeetup.Modules.Users.Presentation/eMeetup.Modules.Users.Presentation.csproj" />
   </Folder>

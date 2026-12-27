@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\eMeetup.Common.Application\eMeetup.Common.Application.csproj" />
+    <ProjectReference Include="..\eMeetup.Modules.Events.Domain\eMeetup.Modules.Events.Domain.csproj" />
+    <ProjectReference Include="..\eMeetup.Modules.Events.IntegrationEvents\eMeetup.Modules.Events.IntegrationEvents.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Templates\Commands\DeleteTemplate\" />
+    <Folder Include="Templates\Commands\ActivateTemplate\" />
+    <Folder Include="Templates\Commands\SaveActivityAsTemplate\" />
+    <Folder Include="Templates\Queries\GetTemplateCategories\" />
+  </ItemGroup>
+
+</Project>

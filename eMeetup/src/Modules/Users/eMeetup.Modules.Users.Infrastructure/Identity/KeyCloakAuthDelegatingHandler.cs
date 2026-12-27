@@ -54,12 +54,13 @@ internal sealed class KeyCloakAuthDelegatingHandler(IOptions<KeyCloakOptions> op
 
         authorizationResponse.EnsureSuccessStatusCode();
 
-        return await authorizationResponse.Content.ReadFromJsonAsync<AuthToken>(cancellationToken);
+        var token = await authorizationResponse.Content.ReadFromJsonAsync<AuthToken>(cancellationToken);
+        return token ?? throw new InvalidOperationException("Failed to deserialize auth token.");
     }
 
     internal sealed class AuthToken
     {
         [JsonPropertyName("access_token")]
-        public string AccessToken { get; init; }
+        public required string AccessToken { get; init; }
     }
 }

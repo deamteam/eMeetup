@@ -178,8 +178,8 @@ internal sealed class KeyCloakClient(HttpClient httpClient)
 public class KeycloakApiException : Exception
 {
     public HttpStatusCode? StatusCode { get; set; }
-    public string ResponseContent { get; set; }
-    public Uri RequestUri { get; set; }
+    public required string ResponseContent { get; set; }
+    public required Uri RequestUri { get; set; }
 
     public KeycloakApiException(string message) : base(message) { }
 }
