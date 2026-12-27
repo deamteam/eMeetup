@@ -3,7 +3,9 @@
     <Project Path="src/eMeetup.AppHost/eMeetup.AppHost.csproj" Id="8686cd1e-a926-4b7e-9796-8114e86bb29b" />
     <Project Path="src/eMeetup.ServiceDefaults/eMeetup.ServiceDefaults.csproj" Id="258c627e-5806-45ea-bb11-1722a6e50c5e" />
   </Folder>
-  <Folder Name="/src/API/" />
+  <Folder Name="/src/API/">
+    <Project Path="src/API/eMeetup.Api/eMeetup.Api.csproj" />
+  </Folder>
   <Folder Name="/src/Clients/">
     <Project Path="src/Clients/eMeetup.HybridApp/eMeetup.HybridApp.csproj" Id="391edc44-0e36-4891-800d-653a2b3f5e6d">
       <Deploy Solution="Debug|*" />
