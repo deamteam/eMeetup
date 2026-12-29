@@ -4,6 +4,7 @@
     <Nullable>enable</Nullable>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <AspireVersion>17.0.2</AspireVersion>
   </PropertyGroup>
 
   <ItemGroup>
@@ -20,7 +21,7 @@
     <PackageVersion Include="Dapper" Version="2.1.89" />
 
     <!-- ===== ASP.NET Core / Identity ===== -->
-    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.QuickGrid" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
@@ -37,19 +38,22 @@
     <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.0.0" />
 
     <!-- ===== Aspire ===== -->
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="$(AspireVersion)" />
     <PackageVersion Include="Aspire.Hosting.Azure.AppContainers" Version="17.0.0" />
     <PackageVersion Include="Aspire.Hosting.Foundry" Version="17.0.0-preview.1.26567.5" />
-    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Redis" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Yarp" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Redis" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Yarp" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Keycloak" Version="17.0.2-preview.1.26615.6" />
     <PackageVersion Include="Aspire.Npgsql" Version="17.0.0" />
     <PackageVersion Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="17.0.0-preview.1.26567.5" />
-    <PackageVersion Include="Aspire.RabbitMQ.Client" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Seq" Version="17.0.0" />
-    <PackageVersion Include="Aspire.StackExchange.Redis" Version="17.0.0" />
+    <PackageVersion Include="Aspire.RabbitMQ.Client" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Seq" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Seq" Version="$(AspireVersion)" />
+    <PackageVersion Include="Aspire.Keycloak.Authentication" Version="17.0.2-preview.1.26615.6" />
+    <PackageVersion Include="Aspire.StackExchange.Redis" Version="$(AspireVersion)" />
     <PackageVersion Include="Aspire.Azure.AI.Extensions.OpenAI" Version="17.0.0-preview.1.26567.5" />
 
     <!-- ===== API Versioning ===== -->
@@ -89,8 +93,10 @@
     <PackageVersion Include="Google.Protobuf" Version="3.36.2" />
 
     <!-- ===== OpenTelemetry ===== -->
-    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Api" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.GrpcNetClient" Version="1.21.0-beta.1" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
@@ -145,6 +151,7 @@
     <PackageVersion Include="Microsoft.NET.StringTools" Version="18.4.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.13.0" />
     <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.IdentityModel.Logging" Version="8.25.0" />
+    <PackageVersion Include="Microsoft.IdentityModel.Logging" Version="8.26.0" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>

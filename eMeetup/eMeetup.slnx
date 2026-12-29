@@ -7,10 +7,10 @@
     <Project Path="src/API/eMeetup.Api/eMeetup.Api.csproj" />
   </Folder>
   <Folder Name="/src/Clients/">
-    <Project Path="src/Clients/eMeetup.HybridApp/eMeetup.HybridApp.csproj" Id="391edc44-0e36-4891-800d-653a2b3f5e6d">
-      <Deploy Solution="Debug|*" />
+    <Project Path="src/Clients/HybridApp/HybridApp.csproj">
+      <Deploy />
     </Project>
-    <Project Path="src/Clients/eMeetup.WebAppComponents/eMeetup.WebAppComponents.csproj" Id="a9727056-3e5b-4f67-ad5a-2e29673f9925" />
+    <Project Path="src/Clients/WebAppComponents/WebAppComponents.csproj" />
   </Folder>
   <Folder Name="/src/Common/">
     <Project Path="src/Common/eMeetup.Common.Application/eMeetup.Common.Application.csproj" />
