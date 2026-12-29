@@ -1,0 +1,28 @@
+{
+  "ConnectionStrings": {
+    "meetupDb": "Host=localhost:5435;Database=meetupDb;Username=postgres;Password=postgres;Include Error Detail=true"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "Users": {
+    "Outbox": {
+      "IntervalInSeconds": 15,
+      "BatchSize": 20
+    },
+    "Inbox": {
+      "IntervalInSeconds": 15,
+      "BatchSize": 20
+    },
+    "KeyCloak": {
+      "AdminUrl": "https://localhost:6001/admin/realms/emeetup/",
+      "TokenUrl": "https://localhost:6001/realms/emeetup/protocol/openid-connect/token",
+      "ConfidentialClientId": "emeetup-confidential-client",
+      "ConfidentialClientSecret": "XZsPdt0pQ44uBq1F97mDFt5hFH3iClBO",
+      "PublicClientId": "emeetup-public-client"
+    }
+  }
+}

@@ -125,6 +125,14 @@ csharp_space_between_method_call_empty_parameter_list_parentheses = false
 csharp_preserve_single_line_statements = true
 csharp_preserve_single_line_blocks = true
 ###############################
+# C# Coding Conventions       #
+###############################
+[*.cs]
+# S6678: PascalCase for log placeholders — отключено, используем camelCase осознанно
+dotnet_diagnostic.S6678.severity = none
+# S6667: logging inside catch without passing exception — отключено осознанно
+dotnet_diagnostic.S6667.severity = none
+###############################
 # VB Coding Conventions       #
 ###############################
 [*.vb]

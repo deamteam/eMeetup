@@ -3,15 +3,36 @@
     <Project Path="src/eMeetup.AppHost/eMeetup.AppHost.csproj" Id="8686cd1e-a926-4b7e-9796-8114e86bb29b" />
     <Project Path="src/eMeetup.ServiceDefaults/eMeetup.ServiceDefaults.csproj" Id="258c627e-5806-45ea-bb11-1722a6e50c5e" />
   </Folder>
-  <Folder Name="/src/API/" />
-  <Folder Name="/src/Clients/">
-    <Project Path="src/Clients/eMeetup.HybridApp/eMeetup.HybridApp.csproj" Id="391edc44-0e36-4891-800d-653a2b3f5e6d">
-      <Deploy Solution="Debug|*" />
-    </Project>
-    <Project Path="src/Clients/eMeetup.WebAppComponents/eMeetup.WebAppComponents.csproj" Id="a9727056-3e5b-4f67-ad5a-2e29673f9925" />
+  <Folder Name="/src/API/">
+    <Project Path="src/API/eMeetup.Api/eMeetup.Api.csproj" />
   </Folder>
-  <Folder Name="/src/Common/" />
+  <Folder Name="/src/Clients/">
+    <Project Path="src/Clients/HybridApp/HybridApp.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="src/Clients/WebAppComponents/WebAppComponents.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/">
+    <Project Path="src/Common/eMeetup.Common.Application/eMeetup.Common.Application.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Domain/eMeetup.Common.Domain.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Infrastructure/eMeetup.Common.Infrastructure.csproj" />
+    <Project Path="src/Common/eMeetup.Common.Presentation/eMeetup.Common.Presentation.csproj" />
+  </Folder>
   <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Events/">
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Application/eMeetup.Modules.Events.Application.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Domain/eMeetup.Modules.Events.Domain.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Infrastructure/eMeetup.Modules.Events.Infrastructure.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.IntegrationEvents/eMeetup.Modules.Events.IntegrationEvents.csproj" />
+    <Project Path="src/Modules/Events/eMeetup.Modules.Events.Presentation/eMeetup.Modules.Events.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Users/">
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.Application/eMeetup.Modules.Users.Application.csproj" />
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.Domain/eMeetup.Modules.Users.Domain.csproj" />
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.Infrastructure/eMeetup.Modules.Users.Infrastructure.csproj" />
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.IntegrationEvents/eMeetup.Modules.Users.IntegrationEvents.csproj" />
+    <Project Path="src/Modules/Users/eMeetup.Modules.Users.Presentation/eMeetup.Modules.Users.Presentation.csproj" />
+  </Folder>
   <Folder Name="/tests/">
   </Folder>
   <Folder Name="/Solution Items/">
@@ -19,5 +40,8 @@
     <File Path="Directory.Packages.props" />
     <File Path="NuGet.config" />
     <File Path="README.md" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/MigrationService/MigrationService.csproj" />
   </Folder>
 </Solution>
